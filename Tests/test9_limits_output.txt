@@ -1,0 +1,2911 @@
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 1 registered in Groupaa, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 1 is verified
+  Team: 1  Category: Groupaa  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 2 registered in Groupaa, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 2 is verified
+  Team: 2  Category: Groupaa  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 3 registered in Groupaa, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 3 is verified
+  Team: 3  Category: Groupaa  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 4 registered in Groupab, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 4 is verified
+  Team: 4  Category: Groupab  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 5 registered in Groupab, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 5 is verified
+  Team: 5  Category: Groupab  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 6 registered in Groupab, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 6 is verified
+  Team: 6  Category: Groupab  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 7 registered in Groupac, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 7 is verified
+  Team: 7  Category: Groupac  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 8 registered in Groupac, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 8 is verified
+  Team: 8  Category: Groupac  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 9 registered in Groupac, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 9 is verified
+  Team: 9  Category: Groupac  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 10 registered in Groupad, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 10 is verified
+  Team: 10  Category: Groupad  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 11 registered in Groupad, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 11 is verified
+  Team: 11  Category: Groupad  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 12 registered in Groupad, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 12 is verified
+  Team: 12  Category: Groupad  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 13 registered in Groupae, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 13 is verified
+  Team: 13  Category: Groupae  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 14 registered in Groupae, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 14 is verified
+  Team: 14  Category: Groupae  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 15 registered in Groupae, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 15 is verified
+  Team: 15  Category: Groupae  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 16 registered in Groupaf, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 16 is verified
+  Team: 16  Category: Groupaf  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 17 registered in Groupaf, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 17 is verified
+  Team: 17  Category: Groupaf  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 18 registered in Groupaf, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 18 is verified
+  Team: 18  Category: Groupaf  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 19 registered in Groupag, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 19 is verified
+  Team: 19  Category: Groupag  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 20 registered in Groupag, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 20 is verified
+  Team: 20  Category: Groupag  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 21 registered in Groupag, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 21 is verified
+  Team: 21  Category: Groupag  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 22 registered in Groupah, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 22 is verified
+  Team: 22  Category: Groupah  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 23 registered in Groupah, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 23 is verified
+  Team: 23  Category: Groupah  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 24 registered in Groupah, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 24 is verified
+  Team: 24  Category: Groupah  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 25 registered in Groupai, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 25 is verified
+  Team: 25  Category: Groupai  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 26 registered in Groupai, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 26 is verified
+  Team: 26  Category: Groupai  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 27 registered in Groupai, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 27 is verified
+  Team: 27  Category: Groupai  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 28 registered in Groupaj, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 28 is verified
+  Team: 28  Category: Groupaj  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 29 registered in Groupaj, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 29 is verified
+  Team: 29  Category: Groupaj  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 30 registered in Groupaj, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 30 is verified
+  Team: 30  Category: Groupaj  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 31 registered in Groupak, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 31 is verified
+  Team: 31  Category: Groupak  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 32 registered in Groupak, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 32 is verified
+  Team: 32  Category: Groupak  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 33 registered in Groupak, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 33 is verified
+  Team: 33  Category: Groupak  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 34 registered in Groupal, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 34 is verified
+  Team: 34  Category: Groupal  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 35 registered in Groupal, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 35 is verified
+  Team: 35  Category: Groupal  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 36 registered in Groupal, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 36 is verified
+  Team: 36  Category: Groupal  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 37 registered in Groupam, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 37 is verified
+  Team: 37  Category: Groupam  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 38 registered in Groupam, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 38 is verified
+  Team: 38  Category: Groupam  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 39 registered in Groupam, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 39 is verified
+  Team: 39  Category: Groupam  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 40 registered in Groupan, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 40 is verified
+  Team: 40  Category: Groupan  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 41 registered in Groupan, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 41 is verified
+  Team: 41  Category: Groupan  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 42 registered in Groupan, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 42 is verified
+  Team: 42  Category: Groupan  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 43 registered in Groupao, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 43 is verified
+  Team: 43  Category: Groupao  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 44 registered in Groupao, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 44 is verified
+  Team: 44  Category: Groupao  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 45 registered in Groupao, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 45 is verified
+  Team: 45  Category: Groupao  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 46 registered in Groupap, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 46 is verified
+  Team: 46  Category: Groupap  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 47 registered in Groupap, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 47 is verified
+  Team: 47  Category: Groupap  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 48 registered in Groupap, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 48 is verified
+  Team: 48  Category: Groupap  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 49 registered in Groupaq, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 49 is verified
+  Team: 49  Category: Groupaq  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 50 registered in Groupaq, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 50 is verified
+  Team: 50  Category: Groupaq  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 51 registered in Groupaq, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 51 is verified
+  Team: 51  Category: Groupaq  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 52 registered in Groupar, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 52 is verified
+  Team: 52  Category: Groupar  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 53 registered in Groupar, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 53 is verified
+  Team: 53  Category: Groupar  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 54 registered in Groupar, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 54 is verified
+  Team: 54  Category: Groupar  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 55 registered in Groupas, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 55 is verified
+  Team: 55  Category: Groupas  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 56 registered in Groupas, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 56 is verified
+  Team: 56  Category: Groupas  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 57 registered in Groupas, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 57 is verified
+  Team: 57  Category: Groupas  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 58 registered in Groupat, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 58 is verified
+  Team: 58  Category: Groupat  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 59 registered in Groupat, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 59 is verified
+  Team: 59  Category: Groupat  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 60 registered in Groupat, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 60 is verified
+  Team: 60  Category: Groupat  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 61 registered in Groupau, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 61 is verified
+  Team: 61  Category: Groupau  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 62 registered in Groupau, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 62 is verified
+  Team: 62  Category: Groupau  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 63 registered in Groupau, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 63 is verified
+  Team: 63  Category: Groupau  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 64 registered in Groupav, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 64 is verified
+  Team: 64  Category: Groupav  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 65 registered in Groupav, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 65 is verified
+  Team: 65  Category: Groupav  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 66 registered in Groupav, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 66 is verified
+  Team: 66  Category: Groupav  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 67 registered in Groupaw, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 67 is verified
+  Team: 67  Category: Groupaw  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 68 registered in Groupaw, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 68 is verified
+  Team: 68  Category: Groupaw  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 69 registered in Groupaw, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 69 is verified
+  Team: 69  Category: Groupaw  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 70 registered in Groupax, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 70 is verified
+  Team: 70  Category: Groupax  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 71 registered in Groupax, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 71 is verified
+  Team: 71  Category: Groupax  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 72 registered in Groupax, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 72 is verified
+  Team: 72  Category: Groupax  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 73 registered in Groupay, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 73 is verified
+  Team: 73  Category: Groupay  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 74 registered in Groupay, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 74 is verified
+  Team: 74  Category: Groupay  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 75 registered in Groupay, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 75 is verified
+  Team: 75  Category: Groupay  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 76 registered in Groupaz, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 76 is verified
+  Team: 76  Category: Groupaz  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 77 registered in Groupaz, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 77 is verified
+  Team: 77  Category: Groupaz  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 78 registered in Groupaz, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 78 is verified
+  Team: 78  Category: Groupaz  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 79 registered in Groupba, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 79 is verified
+  Team: 79  Category: Groupba  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 80 registered in Groupba, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 80 is verified
+  Team: 80  Category: Groupba  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 81 registered in Groupba, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 81 is verified
+  Team: 81  Category: Groupba  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 82 registered in Groupbb, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 82 is verified
+  Team: 82  Category: Groupbb  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 83 registered in Groupbb, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 83 is verified
+  Team: 83  Category: Groupbb  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 84 registered in Groupbb, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 84 is verified
+  Team: 84  Category: Groupbb  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 85 registered in Groupbc, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 85 is verified
+  Team: 85  Category: Groupbc  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 86 registered in Groupbc, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 86 is verified
+  Team: 86  Category: Groupbc  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 87 registered in Groupbc, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 87 is verified
+  Team: 87  Category: Groupbc  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 88 registered in Groupbd, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 88 is verified
+  Team: 88  Category: Groupbd  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 89 registered in Groupbd, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 89 is verified
+  Team: 89  Category: Groupbd  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 90 registered in Groupbd, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 90 is verified
+  Team: 90  Category: Groupbd  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 91 registered in Groupbe, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 91 is verified
+  Team: 91  Category: Groupbe  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 92 registered in Groupbe, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 92 is verified
+  Team: 92  Category: Groupbe  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 93 registered in Groupbe, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 93 is verified
+  Team: 93  Category: Groupbe  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 94 registered in Groupbf, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 94 is verified
+  Team: 94  Category: Groupbf  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 95 registered in Groupbf, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 95 is verified
+  Team: 95  Category: Groupbf  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 96 registered in Groupbf, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 96 is verified
+  Team: 96  Category: Groupbf  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 97 registered in Groupbg, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 97 is verified
+  Team: 97  Category: Groupbg  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 98 registered in Groupbg, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 98 is verified
+  Team: 98  Category: Groupbg  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 99 registered in Groupbg, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 99 is verified
+  Team: 99  Category: Groupbg  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 100 registered in Groupbh, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 100 is verified
+  Team: 100  Category: Groupbh  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Teams: 101
+Registrations: 100
+Waiting for verification: 0
+Cancellations in history: 0
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Registration list is full (100)
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Registration cancelled
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 101 registered in Last, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Cannot undo, the registration list is full
+This cancellation is removed from the history
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: No cancellations
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter category:   Team: 4  Category: Groupab  Status: Verified
+  Team: 5  Category: Groupab  Status: Verified
+  Team: 6  Category: Groupab  Status: Verified
+Teams in Groupab: 3 of 3
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter category:   Team: 100  Category: Groupbh  Status: Verified
+Teams in Groupbh: 1 of 3
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Teams: 101
+Registrations: 100
+Waiting for verification: 1
+Cancellations in history: 0
+Next team to verify: 101
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Goodbye

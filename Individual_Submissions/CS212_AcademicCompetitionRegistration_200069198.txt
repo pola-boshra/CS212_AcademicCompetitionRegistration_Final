@@ -1,0 +1,23 @@
+Course: CS212 - Data Structures
+Project Title: Academic Competition Registration System
+Project Number: 102
+Registered Practical Section: K1
+Team ID / Number: 102
+
+Student Name: Al-Shaymaa Ezzat Mohamed Sallouma
+Student University ID: 200069198
+
+Team Members:
+Pola Antonios Boshra Eshak Tony - 200072146
+Al-Shaymaa Ezzat Mohamed Sallouma - 200069198
+Omar Mustafa Sayed Mustafa - 200068601
+Mohamed Ali Ibrahim Mahmoud Hassan - 200071933
+Razan Mohamed Khairy Abdel-Maksoud Ibrahem - 200067675
+
+Assigned responsibility: Stack (recent registration cancellations)
+Relevant files: cancels.h, main.cpp
+Relevant functions: push; pop; peekStack; isStackEmpty; isStackFull; stackSize; removeOldest; displayStack; cancelRegistration; undoCancel
+Assigned testing: LIFO undo, refused undo and full-stack cases
+Confirmed actual contribution: Contributed to the cancellation stack and the undo workflow.
+
+Project URL: [INSERT FINAL GITHUB OR ONEDRIVE LINK HERE]

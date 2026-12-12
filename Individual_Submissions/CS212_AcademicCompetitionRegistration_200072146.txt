@@ -1,0 +1,23 @@
+Course: CS212 - Data Structures
+Project Title: Academic Competition Registration System
+Project Number: 102
+Registered Practical Section: K1
+Team ID / Number: 102
+
+Student Name: Pola Antonios Boshra Eshak Tony
+Student University ID: 200072146
+
+Team Members:
+Pola Antonios Boshra Eshak Tony - 200072146
+Al-Shaymaa Ezzat Mohamed Sallouma - 200069198
+Omar Mustafa Sayed Mustafa - 200068601
+Mohamed Ali Ibrahim Mahmoud Hassan - 200071933
+Razan Mohamed Khairy Abdel-Maksoud Ibrahem - 200067675
+
+Assigned responsibility: Team Leader, menu, integration, sorting and searching
+Relevant files: main.cpp, sortsearch.h
+Relevant functions: main; readNumber; readWord; fixName; summary; copyList; bubbleSort; binarySearch; displaySorted; searchByCategory
+Assigned testing: Full workflow, input validation, sort and binary search cases
+Confirmed actual contribution: Served as team leader, built the menu and integration, and contributed to Bubble Sort and Binary Search.
+
+Project URL: [INSERT FINAL GITHUB OR ONEDRIVE LINK HERE]

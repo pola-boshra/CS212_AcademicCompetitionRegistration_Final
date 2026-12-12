@@ -1,0 +1,169 @@
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Invalid input, enter a number: Teams: 0
+Registrations: 0
+Waiting for verification: 0
+Cancellations in history: 0
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Invalid input, enter a number: Teams: 0
+Registrations: 0
+Waiting for verification: 0
+Cancellations in history: 0
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Invalid input, enter a number: Invalid input, enter a number: No teams
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Invalid input, enter a number: Enter number of members (1-5): Enter name of member 1: Please enter one word only
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: No teams
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Invalid input, enter a number: Enter name of member 1: Enter name of member 2: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID:   Team: 5  Members (2): Ali, Sara
+  Not registered in any category
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Please enter one word only
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID:   Team: 5  Members (2): Ali, Sara
+  Not registered in any category
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Please enter one word only
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 5 registered in Robotics, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 6 registered in Robotics, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter category:   Team: 5  Category: Robotics  Status: Pending
+  Team: 6  Category: Robotics  Status: Pending
+Teams in Robotics: 2 of 3
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Invalid input, enter a number: Teams: 2
+Registrations: 2
+Waiting for verification: 2
+Cancellations in history: 0
+Next team to verify: 5
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Invalid input, enter a number:   Team: 5  Category: Robotics  Status: Pending
+  Team: 6  Category: Robotics  Status: Pending
+Total registrations: 2
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Invalid input, enter a number: Goodbye

@@ -1,0 +1,23 @@
+Course: CS212 - Data Structures
+Project Title: Academic Competition Registration System
+Project Number: 102
+Registered Practical Section: K2
+Team ID / Number: 102
+
+Student Name: Razan Mohamed Khairy Abdel-Maksoud Ibrahem
+Student University ID: 200067675
+
+Team Members:
+Pola Antonios Boshra Eshak Tony - 200072146
+Al-Shaymaa Ezzat Mohamed Sallouma - 200069198
+Omar Mustafa Sayed Mustafa - 200068601
+Mohamed Ali Ibrahim Mahmoud Hassan - 200071933
+Razan Mohamed Khairy Abdel-Maksoud Ibrahem - 200067675
+
+Assigned responsibility: Queue (teams awaiting verification)
+Relevant files: verify.h, main.cpp
+Relevant functions: enqueue; dequeue; queueFront; isQueueEmpty; isQueueFull; queueSize; inQueue; displayQueue; verifyNext; nextTeam
+Assigned testing: FIFO verification, circular wraparound, empty and full queue cases
+Confirmed actual contribution: Contributed to the verification queue and the verify option.
+
+Project URL: [INSERT FINAL GITHUB OR ONEDRIVE LINK HERE]

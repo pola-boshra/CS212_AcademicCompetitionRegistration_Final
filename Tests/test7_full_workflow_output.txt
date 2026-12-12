@@ -1,0 +1,154 @@
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Enter name of member 2: Enter name of member 3: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 10 registered in Programming, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Next team to verify:
+  Team: 10  Members (3): Ali, Sara, Omar
+  Team: 10  Category: Programming  Status: Pending
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 10 is verified
+  Team: 10  Category: Programming  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID:   Team: 10  Members (3): Ali, Sara, Omar
+  Team: 10  Category: Programming  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Registration cancelled
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice:   Team 10 cancelled from Programming
+Cancellations: 1 of 10
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 10 is back in Programming
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice:   Team: 10  Category: Programming  Status: Verified
+Total registrations: 1
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Registration cancelled
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Team has a cancellation in the history, cannot delete
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice:   Team 10 cancelled from Programming
+Cancellations: 1 of 10
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 10 is back in Programming
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Teams: 1
+Registrations: 1
+Waiting for verification: 0
+Cancellations in history: 0
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Invalid Choice
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Invalid input, enter a number: Goodbye

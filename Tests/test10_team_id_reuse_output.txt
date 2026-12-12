@@ -1,0 +1,235 @@
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 10 registered in Math, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 10 is verified
+  Team: 10  Category: Math  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Registration cancelled
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Team has a cancellation in the history, cannot delete
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: This ID already exists
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 10 is back in Math
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID:   Team: 10  Members (1): Ali
+  Team: 10  Category: Math  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Registration cancelled
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 20 registered in Math, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 30 registered in Math, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter category: Team 40 registered in Math, waiting for verification
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 20 is verified
+  Team: 20  Category: Math  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 30 is verified
+  Team: 30  Category: Math  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Team 40 is verified
+  Team: 40  Category: Math  Status: Verified
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Cannot undo, category Math is full
+This cancellation is removed from the history
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Team deleted
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID: Enter number of members (1-5): Enter name of member 1: Team added
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Nothing to undo
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Enter team ID:   Team: 10  Members (1): Hany
+  Not registered in any category
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Teams: 4
+Registrations: 3
+Waiting for verification: 0
+Cancellations in history: 0
+
+===== Competition Registration =====
+Teams         : 1-Add  2-Search  3-Update  4-Delete  5-Display
+Registrations : 6-Register  7-Cancel  8-Search  9-Display
+                10-Sort by category  11-Teams in a category
+Verification  : 12-Verify next  13-Display queue  14-Next team
+Cancellations : 15-Undo last  16-Display
+17-Summary  0-Exit
+Enter your choice: Goodbye

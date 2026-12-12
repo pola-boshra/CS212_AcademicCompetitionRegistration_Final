@@ -1,0 +1,23 @@
+Course: CS212 - Data Structures
+Project Title: Academic Competition Registration System
+Project Number: 102
+Registered Practical Section: K2
+Team ID / Number: 102
+
+Student Name: Mohamed Ali Ibrahim Mahmoud Hassan
+Student University ID: 200071933
+
+Team Members:
+Pola Antonios Boshra Eshak Tony - 200072146
+Al-Shaymaa Ezzat Mohamed Sallouma - 200069198
+Omar Mustafa Sayed Mustafa - 200068601
+Mohamed Ali Ibrahim Mahmoud Hassan - 200071933
+Razan Mohamed Khairy Abdel-Maksoud Ibrahem - 200067675
+
+Assigned responsibility: Linked List (competition categories and teams)
+Relevant files: registrations.h, main.cpp
+Relevant functions: insertReg; searchReg; countInCategory; deleteReg; displayRegs; deleteRegs; registerTeam; findRegistration
+Assigned testing: List insert, search, delete (first, middle, last) and category limit cases
+Confirmed actual contribution: Contributed to the registration linked list and the register option.
+
+Project URL: [INSERT FINAL GITHUB OR ONEDRIVE LINK HERE]
