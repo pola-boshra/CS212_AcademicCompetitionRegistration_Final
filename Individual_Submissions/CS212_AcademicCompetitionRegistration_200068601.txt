@@ -1,0 +1,21 @@
+Course: CS212 - Data Structures
+
+PROJECT INFORMATION:
+Project Title: Academic Competition Registration System
+Project Number: 102
+Registered Practical Section: CRN:7182 (K2)
+Team ID / Number: 102
+
+STUDENT INFORMATION:
+Student Name: Omar Mustafa Sayed Mustafa
+Student University ID: 200068601
+
+Team Members:
+Pola Antonios Boshra Eshak Tony - 200072146
+Al-Shaymaa Ezzat Mohamed Sallouma - 200069198
+Omar Mustafa Sayed Mustafa - 200068601
+Mohamed Ali Ibrahim Mahmoud Hassan - 200071933
+Razan Mohamed Khairy Abdel-Maksoud Ibrahem - 200067675
+
+Project URL:
+https://github.com/pola-boshra/CS212_AcademicCompetitionRegistration_Final
